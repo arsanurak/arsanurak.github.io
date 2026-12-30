@@ -31,7 +31,7 @@ jobs:
       # that Checks would fail. Keep the two in step: change one, change both.
 
       # Installs the Node version pinned in mise.toml
-      - uses: jdx/mise-action@2d8d4cafcbd33be2ea37d2b6f5ad595363d1f1ca # v5.1.1
+      - uses: jdx/mise-action@409a78585f16b1cb5a75497118d8054c35839b01 # v5.6.2
 
       # Installs exactly what package-lock.json lists
       - run: npm ci
@@ -54,7 +54,7 @@ jobs:
       - run: npm run lighthouse
 
       # Uploads the checked dist/ as the Pages artifact for the deploy job.
-      - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         with:
           path: dist/
 
